@@ -14,3 +14,11 @@ datasource db {
   provider = "mysql"
   url      = env("DATABASE_URL")
 }
+
+model Termekek {
+  id Int @id @default(autoincrement())
+  nev String
+  ar Int
+  elerheto Boolean @default(false)
+  createdAt DateTime @default(now())
+}
